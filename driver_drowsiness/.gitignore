@@ -1,0 +1,7 @@
+models/*.h5
+models/*.dat
+*.h5
+*.dat
+__pycache__/
+*.pyc
+.vscode/
